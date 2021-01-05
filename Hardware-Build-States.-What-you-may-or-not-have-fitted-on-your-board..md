@@ -13,7 +13,7 @@ Less Important
 4. U67 &U68 Opto-isolators(EL817). These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
 
-![Top side components](https://imgur.com/hqTh04X)
+![Top side components](https://i.imgur.com/hqTh04X.png)
 
 
 On the underside of the board, the important points are:-
@@ -24,4 +24,4 @@ Less important.
 
 3. U69 &U70 Opto-isolators(PC817). These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
-![Underside components](https://imgur.com/rtgb9az)
+![Underside components](https://i.imgur.com/rtgb9az.png)
