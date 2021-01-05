@@ -64,7 +64,7 @@ _**TODO** provide a template for a hardware module, similar to Digilents PMOD._
 
 Options go from $60 Digilent programming cables to $5 FTDI JTAG dongles.
 
-- XILINX: JTAG SMT2 
+- XILINX: JTAG SMT2 [UK eBay](https://www.ebay.co.uk/itm/Xilinx-Platform-USB-Download-Cable-Jtag-Programmer-for-FPGA-CPLD-C-Mod-XC2C64A/391876366607)
 
 One can also use a raspberry pi or another ebaz board as programming cable (Xilinx Virtual Cable).
 
