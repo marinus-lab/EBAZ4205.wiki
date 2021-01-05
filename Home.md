@@ -1,1 +1,73 @@
-Welcome to the EBAZ4205 wiki!
+# Welcome to the EBAZ4205 wiki!
+
+This is a community project, so if you have any useful information, feel free to edit this page, add additional pages, etc.
+
+You don't need to be a contributor, only a Github account is required.
+
+# Hardware
+
+## EBAZ4205 board
+
+### Getting the board
+
+You can source it from multiple places
+
+* XianYu (Idlefish) is the chinese Craigslist and the initial source of these boards.
+  This is where you can get them the cheapest, but it's only available to locals.
+* Taobao is a well known reseller site. Boards go for about 30 CNY ($5) here.
+  While Taobao only ships to specific foreign countries, there are reshipping services which can ship to other countries.
+  
+  See https://www.howtotao.com/buy-from-taobao/ for more info.
+
+* AliExpress is a reseller site adapted for foreigners. It's the simplest to buy from, but boards usually go for > $10.
+* ebay, but it's not recommended, people seem to be price gouging these boards
+
+Search for "ebaz", "ebaz4205", "zynq".
+
+Do note that since these boards were usually used and stored in pretty bad conditions, some may have defects, so buying multiple is recommended.
+
+### Revisions
+
+There seem to be two variants of these boards floating around:
+* the initial version, which has the ethernet crystal, optocouplers
+* the cost-reduced version, same PCB, but with the aforementioned components missing
+
+They are suspected to have different bitstreams (presumably to support crystal-less operation of the ethernet phy).
+
+None of these boards had all components populated (schematics list these components as NC).
+
+## Expansion boards
+
+There are a couple boards available from various vendors
+
+_**TODO** link them here_
+
+but as this board was initially a miner controller and not a development board, options are limited.
+
+Some community effort has already been seen on chinese forums
+
+_**TODO** link them here_
+
+and the community is encouraged to develop its own boards
+
+_**TODO** provide a template for a hardware module, similar to Digilents PMOD._
+
+## Programming/Debug adapters
+
+Options go from $60 Digilent programming cables to $5 FTDI JTAG dongles.
+
+_**TODO** link whatever adapter that has worked for you_
+
+One can also use a raspberry pi or another ebaz board as programming cable (Xilinx Virtual Cable).
+
+_**TODO** create and link a page with detailed programming instructions (both Vivado and open source tools) - for now, see [issue #4](https://github.com/xjtuecho/EBAZ4205/issues/4)_
+
+# Software
+
+## Development tools
+
+_**TODO** provide guide for which Xilinx tools to install, and workarounds required (on Linux)_
+
+## Examples
+
+_**TODO** list demo projects that people have tested and reported working_
