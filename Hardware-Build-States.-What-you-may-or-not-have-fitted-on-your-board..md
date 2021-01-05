@@ -24,4 +24,4 @@ Less important.
 
 3. U69 &U70 Opto-isolators. These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
-![Underside components](https://burtonscomputers.co.uk/ebaz4205/files/02-PCB-TL.png)
+![Underside components](https://burtonscomputers.co.uk/ebaz4205/files/02-PCB-TL-sm.png)
