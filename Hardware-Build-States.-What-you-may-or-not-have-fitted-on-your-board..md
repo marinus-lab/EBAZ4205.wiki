@@ -1,4 +1,4 @@
-![Top Components](https://burtonscomputers.co.uk/ebaz4205/files/01-PCB-TL.png)# What you MAY have
+# What you may have.
 
 These boards are supplied in various build states. This means you may not have all the parts (some shown in photos below) that you will need to get the board talking to you.
 
@@ -12,6 +12,7 @@ Less Important
 3. Y3 Ethernet Crystal. This device is not actually needed. The Ethernet Phy is connected to the PL side of the Zynq. This means the PL logic needs to be programmed for the Ethernet connector to work. The PL can provide the required clock instead of the Crystal.
 4. U67 &U68 Opto-isolators. These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
 ![Top side components](https://burtonscomputers.co.uk/ebaz4205/files/01-PCB-TL.png)
 
 
