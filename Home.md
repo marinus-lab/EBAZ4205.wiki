@@ -47,6 +47,8 @@ This [page](https://github.com/xjtuecho/EBAZ4205/wiki/Hardware-Build-States.-Wha
 There are a couple boards available from various vendors
 
 - [VGA & UART](https://www.aliexpress.com/item/1005001728565885.html)
+- [VGA & Camera](https://www.aliexpress.com/item/1005001530012988.html)
+
 
 but as this board was initially a miner controller and not a development board, options are limited.
 
