@@ -10,7 +10,7 @@ On the first picture, the important points are:-
 Less Important
 
 3. Y3 Ethernet Crystal. This device is not actually needed. The Ethernet Phy is connected to the PL side of the Zynq. This means the PL logic needs to be programmed for the Ethernet connector to work. The PL can provide the required clock instead of the Crystal.
-4. U67 &U68 Opto-isolators. These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
+4. U67 &U68 Opto-isolators(EL817). These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
 
 ![Top side components](http://burtonscomputers.co.uk/ebaz4205/files/01-PCB-TL-sm.png)
@@ -22,6 +22,6 @@ On the underside of the board, the important points are:-
 
 Less important. 
 
-3. U69 &U70 Opto-isolators. These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
+3. U69 &U70 Opto-isolators(PC817). These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
 ![Underside components](https://burtonscomputers.co.uk/ebaz4205/files/02-PCB-TL-sm.png)
