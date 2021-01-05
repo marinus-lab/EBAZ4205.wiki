@@ -13,7 +13,7 @@ Less Important
 4. U67 &U68 Opto-isolators. These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
 
-![Top side components](http://burtonscomputers.co.uk/ebaz4205/files/01-PCB-TL.png)
+![Top side components](http://burtonscomputers.co.uk/ebaz4205/files/01-PCB-TL-sm.png)
 
 
 On the underside of the board, the important points are:-
