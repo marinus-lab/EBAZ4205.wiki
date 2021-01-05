@@ -17,7 +17,7 @@ Less Important
 
 
 On the underside of the board, the important points are:-
-1. D24. Many boards are supplied without this device. This device is not essential as the board can be powered vis the 3 2mm pitch data connectors. However, the J4 Molex connector is preferred as it provides additional filtering and should be an easier connector to source.
+1. D24. Many boards are supplied without this device. This device is not essential as the board can be powered vis the 3 2mm pitch data connectors. However, the J4 Molex connector is preferred as it provides additional filtering and should be an easier connector to source. One of the other large diodes (like D23) can be moved to D24 if the DATA3 is not going to be used to provide power.
 2. BOOT Select Resistor: R2577 and R2584. The resistor is on R2584 by default, which indicates boot from NAND. If you want to boot from TF card, move R2584 to R2577.
 
 Less important. 
