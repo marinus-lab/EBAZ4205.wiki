@@ -8,6 +8,7 @@ On the first picture, the important points are:-
 2. TF or uSD Card slot. Again you can live without this device, but your development life will be easier if you have one.
 
 Less Important
+
 3. Y3 Ethernet Crystal. This device is not actually needed. The Ethernet Phy is connected to the PL side of the Zynq. This means the PL logic needs to be programmed for the Ethernet connector to work. The PL can provide the required clock instead of the Crystal.
 4. U67 &U68 Opto-isolators. These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
