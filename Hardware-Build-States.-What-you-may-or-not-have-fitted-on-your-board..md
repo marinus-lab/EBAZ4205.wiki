@@ -12,7 +12,7 @@ Less Important
 3. Y3 Ethernet Crystal. This device is not actually needed. The Ethernet Phy is connected to the PL side of the Zynq. This means the PL logic needs to be programmed for the Ethernet connector to work. The PL can provide the required clock instead of the Crystal.
 4. U67 &U68 Opto-isolators. These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
-![Top side components](https://burtonscomputers.co.uk/ebaz4205/files/01-PCB-TL.png)
+![Top side components](https://app.photobucket.com/u/gdburton/a/523e2c4a-bab3-499b-8e79-0ff7630d9a00/p/2da20871-7c41-4616-8c3b-30ecb77c43d4)
 
 On the underside of the board, the important points are:-
 1. D24. Many boards are supplied without this device. This device is not essential as the board can be powered vis the 3 2mm pitch data connectors. However, the J4 Molex connector is preferred as it provides additional filtering and should be an easier connector to source.
