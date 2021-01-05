@@ -36,6 +36,8 @@ They are suspected to have different bitstreams (presumably to support crystal-l
 
 None of these boards had all components populated (schematics list these components as NC).
 
+This [page](https://github.com/xjtuecho/EBAZ4205/wiki/Hardware-Build-States.-What-you-may-or-not-have-fitted-on-your-board.) provides some more info on the parts which may be missing from your board and their relevance.
+
 ## Expansion boards
 
 There are a couple boards available from various vendors
