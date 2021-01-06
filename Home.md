@@ -114,19 +114,22 @@ _**TODO** list demo projects that people have tested and reported working_
 
 # Beyond EBAZ
 
-We live in an exciting time where once prohibitively expensive hardware and software tools have become available to the average hobbyist. EBAZ is a good example, but there are other very good candidates which you can look into:
+We live in an exciting time where once prohibitively expensive hardware and software tools have become available to the average hobbyist.
 
-_**TODO** list other cheap FPGA development boards - bonus points if they are open source_
+EBAZ is a good example, but there are other very good candidates which you can look into:
 
-Sub $20:
+Sub $15:
 - [Sipeed Tang Nano](https://xess.com/tang_nano_user/docs/_site/getting_started/) - GOWIN GW1N-1
 - [ColorLight 5A-75B](https://hackaday.com/2020/01/24/new-part-day-led-driver-is-fpga-dev-board-in-disguise/) - Lattice ECP5-25
 
 Sub $50:
-- [Fomu](https://www.crowdsupply.com/sutajio-kosagi/fomu) - Lattice ICE40UP5K - literally fits inside a USB
+- [Fomu](https://www.crowdsupply.com/sutajio-kosagi/fomu) - Lattice ICE40UP5K - literally fits inside a USB port
 
 Sub $100:
 - [ICEBreaker](https://www.crowdsupply.com/1bitsquared/icebreaker-fpga) - Lattice iCE40UP5k 
+- [MiniZed](http://zedboard.org/product/minized) - Xilinx Zynq 7Z007S (single-core)
 - [Sinckerdoodle](https://krtkl.com/snickerdoodle/) - Zynq-7010
+
+_**TODO** list other cheap FPGA development boards - bonus points if they are open source_
 
 And if you want to try yourself in ASIC development, there's also [Google SkyWater PDK](https://github.com/google/skywater-pdk) ;)
