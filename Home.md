@@ -13,8 +13,26 @@ Since contribution is open (and encouraged!) for everyone, let's follow a few ru
   - [create your own repository](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/create-a-repo)  
   - [add your files there](https://docs.github.com/en/free-pro-team@latest/github/managing-files-in-a-repository/adding-a-file-to-a-repository) and link them in a relevant section in this Wiki.
   - if the addition ends up being useful for the whole community, it will be added to the EBAZ4205 repository as a [subtree](https://www.youtube.com/watch?v=t3Qhon7burE) (still up for debate)
+ - **if you have used any existing resources, be sure to acknowledge and link to the work.** \
+   Everybody likes the warm fuzzy feeling of contribution, so let's make sure more people get it :)
 
 If you have any questions, just ask in the Telegram group or post in the [documentation section of discussions](https://github.com/xjtuecho/EBAZ4205/discussions/categories/documentation), and we'll figure something out.
+
+## Table of Contents
+
+- [Hardware](#hardware)
+  - [EBAZ4205 board](#ebaz4205-board)
+    - [Getting the board](#getting-the-board)
+    - [Revisions](#revisions)
+  - [Schematic & PCB files](#schematic--pcb-files)
+  - [Expansion boards](#expansion-boards)
+  - [Programming/Debug adapters](#programmingdebug-adapters)
+- [Software](#software)
+  - [Development tools](#development-tools)
+  - [Examples](#examples)
+- [Beyond EBAZ](#beyond-ebaz)
+
+_Generated using "Markdown All in One" (yzhang.markdown-all-in-one) plugin in VSCode._
 
 # Hardware
 
@@ -93,3 +111,22 @@ _**TODO** provide guide for which Xilinx tools to install, and workarounds requi
 ## Examples
 
 _**TODO** list demo projects that people have tested and reported working_
+
+# Beyond EBAZ
+
+We live in an exciting time where once prohibitively expensive hardware and software tools have become available to the average hobbyist. EBAZ is a good example, but there are other very good candidates which you can look into:
+
+_**TODO** list other cheap FPGA development boards - bonus points if they are open source_
+
+Sub $20:
+- [Sipeed Tang Nano](https://xess.com/tang_nano_user/docs/_site/getting_started/) - GOWIN GW1N-1
+- [ColorLight 5A-75B](https://hackaday.com/2020/01/24/new-part-day-led-driver-is-fpga-dev-board-in-disguise/) - Lattice ECP5-25
+
+Sub $50:
+- [Fomu](https://www.crowdsupply.com/sutajio-kosagi/fomu) - Lattice ICE40UP5K - literally fits inside a USB
+
+Sub $100:
+- [ICEBreaker](https://www.crowdsupply.com/1bitsquared/icebreaker-fpga) - Lattice iCE40UP5k 
+- [Sinckerdoodle](https://krtkl.com/snickerdoodle/) - Zynq-7010
+
+And if you want to try yourself in ASIC development, there's also [Google SkyWater PDK](https://github.com/google/skywater-pdk) ;)
