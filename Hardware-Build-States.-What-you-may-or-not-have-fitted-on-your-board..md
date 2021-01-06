@@ -38,6 +38,7 @@ U70, R2557, R2555
 
 Added:
 R2553, R2552, R2554, R2557 **33 ohm**
+
 33 ohm resisters are bypassing the missing opto-isolators and resistors for PWM and SPEED for fan.
 
 Missing: (next to U24 Lan)
