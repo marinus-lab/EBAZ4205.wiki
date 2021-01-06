@@ -25,3 +25,28 @@ Less important.
 3. U69 &U70 Opto-isolators(PC817). These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
 ![Underside components](https://i.imgur.com/rtgb9az.png)
+
+
+Information about missing components and what different.
+
+Missing: (next to J5, J3 Fan Headers)
+U67, R2546, R2544, R2545
+U68, R2548, R2549, R2547
+U69, R2554, R2551
+U70, R2557, R2555
+Added:
+R2553, R2552, R2554, R2557 33 ohm
+33 ohm resisters are bypassing the missing opto-isolators and resistors for PWM and SPEED for fan.
+
+Missing: (next to U24 Lan)
+Y3 25MHz xtal
+C377, C380 22pF
+No oscillator for U24 LAN IC?
+
+Missing: (next to U72)
+C2394 100nF
+C2398 3.9uF
+not really an issue as U72 IC and other components are missing and these are just extra bypass caps
+
+SWITCH S3 can be added if you short out missing R2649 Zero Ohm Resistor.
+Or you can just link right leg of SW2 to right leg of SW3 if looking from front of PCB (leg closest to LAN socket)
