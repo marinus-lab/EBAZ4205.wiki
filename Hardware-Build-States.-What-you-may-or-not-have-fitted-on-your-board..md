@@ -27,7 +27,7 @@ Less important.
 ![Underside components](https://i.imgur.com/rtgb9az.png)
 
 
-Information about missing components and what different.
+**Information about missing components and what different.**
 
 Missing: (next to J5, J3 Fan Headers)
 
@@ -37,17 +37,17 @@ U69, R2554, R2551
 U70, R2557, R2555
 
 Added:
-R2553, R2552, R2554, R2557 33 ohm
+R2553, R2552, R2554, R2557 **33 ohm**
 33 ohm resisters are bypassing the missing opto-isolators and resistors for PWM and SPEED for fan.
 
 Missing: (next to U24 Lan)
-Y3 25MHz xtal
-C377, C380 22pF
+Y3 **25MHz xtal**
+C377, C380 **22pF**
 No oscillator for U24 LAN
 
 Missing: (next to U72)
-C2394 100nF
-C2398 3.9uF
+C2394 **100nF**
+C2398 **3.9uF**
 not really an issue as U72 IC and other components are missing and these are just extra bypass caps
 
 SWITCH S3 can be added if you short out missing R2649 Zero Ohm Resistor.
