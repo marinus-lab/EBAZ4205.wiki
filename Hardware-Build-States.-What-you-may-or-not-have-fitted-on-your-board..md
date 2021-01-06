@@ -46,6 +46,9 @@ R2553, R2552, R2554, R2557 **33 ohm**
 
 33 ohm resisters are bypassing the missing opto-isolators and resistors for PWM and SPEED for fan.
 
+Due to no Isolation be careful if applying more than the maximum allowed 1.2 to 3.3V of FPGA I/O set Voltage.
+
+
 
 Missing: (next to U24 Lan)
 
