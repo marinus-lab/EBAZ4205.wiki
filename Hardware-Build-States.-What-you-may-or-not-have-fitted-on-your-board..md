@@ -13,6 +13,8 @@ Less Important
 4. U67 &U68 Opto-isolators(EL817). These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
 
 
+
+
 ![Top side components](https://i.imgur.com/hqTh04X.png)
 
 
@@ -22,7 +24,8 @@ On the underside of the board, the important points are:-
 
 Less important. 
 
-3. U69 &U70 Opto-isolators(PC817). These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)
+3. U69 &U70 Opto-isolators(PC817). These devices are not really required unless you specifically want to use them. In this case, if they are missing then they will need to be fitted. :-)\
+If U69 and U70 are present, then pin 4 (labelled as pwm) of J4/J5 can only be used as outputs. The output side of the opto-isolator is connected the VCC pins on J3/4/5 through pull-up resistors R2550 and R2556, so make sure anything connected to pin 4 can handle the voltage on J3/4/5.
 
 ![Underside components](https://i.imgur.com/rtgb9az.png)
 
@@ -47,7 +50,7 @@ R2553, R2552, R2554, R2557 **33 ohm**
 33 ohm resisters are bypassing the missing opto-isolators and resistors for PWM and SPEED for fan.
 
 Due to no Isolation be careful if applying more than the maximum allowed 1.2 to 3.3V of FPGA I/O set Voltage.
-
+In addition, pin 3 on J3 and J5 (labelled as speed) is connected to 3.3V via pull-up resistors R1344 and R1361, so using logic levels less than 3.3V should probably be avoided on those pins. Alternatively, just remove those resistors.
 
 
 Missing: (next to U24 Lan)
