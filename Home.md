@@ -70,8 +70,6 @@ None of these boards had all components populated (schematics list these compone
 
 ## Schematic & PCB files
 
-ProgrammerSought articles about modifying and programming EBAZ4205
-
 - https://github.com/Elrori/EBAZ4205
 
 ## Expansion boards
@@ -107,6 +105,8 @@ _**TODO** create and link a page with detailed programming instructions (both Vi
 # Software
 
 ## Development tools
+
+ProgrammerSought articles about modifying and programming EBAZ4205
 
 https://programmersought.com/article/39142405511/
 
