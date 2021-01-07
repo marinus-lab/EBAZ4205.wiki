@@ -134,6 +134,9 @@ Sub $100:
 - [MiniZed](http://zedboard.org/product/minized) - Xilinx Zynq 7Z007S (single-core)
 - [Sinckerdoodle](https://krtkl.com/snickerdoodle/) - Zynq-7010
 
+Above $100, but honorable mentions
+- [ULX3S](https://radiona.org/ulx3s/) - multiple versions, Lattice ECP5 12F to 85F
+
 _**TODO** list other cheap FPGA development boards - bonus points if they are open source_
 
 And if you want to try yourself in ASIC development, there's also [Google SkyWater PDK](https://github.com/google/skywater-pdk) ;)
