@@ -106,7 +106,7 @@ _**TODO** create and link a page with detailed programming instructions (both Vi
 
 ## Development tools
 
-_**TODO** provide guide for which Xilinx tools to install, and workarounds required (on Linux)_
+https://programmersought.com/article/39142405511/
 
 ## Examples
 
