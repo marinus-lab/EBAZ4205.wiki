@@ -124,10 +124,12 @@ EBAZ is a good example, but there are other very good candidates which you can l
 
 Sub $15:
 - [Sipeed Tang Nano](https://xess.com/tang_nano_user/docs/_site/getting_started/) - GOWIN GW1N-1
-- [ColorLight 5A-75B](https://hackaday.com/2020/01/24/new-part-day-led-driver-is-fpga-dev-board-in-disguise/) - Lattice ECP5-25
+- [ColorLight 5A-75B](https://hackaday.com/2020/01/24/new-part-day-led-driver-is-fpga-dev-board-in-disguise/) - Lattice ECP5-25, [More infomation](https://github.com/q3k/chubby75), Scavenged LED control receiver card
+- [HWIC-3G-CDMA](https://github.com/tomverbeure/cisco-hwic-3g-cdma/) - Altera EP2C35, Scavenged Cisco router module
 
 Sub $50:
 - [Fomu](https://www.crowdsupply.com/sutajio-kosagi/fomu) - Lattice ICE40UP5K - literally fits inside a USB port
+- [Nameless Monitor G-SYNC Module](https://twitter.com/Claude1079/status/1122467197933240322) - Altera Arria V GX, [More information](https://hackaday.io/project/159853-fpga-board-hack), Scavenged monitor G-SYNC module
 
 Sub $100:
 - [ICEBreaker](https://www.crowdsupply.com/1bitsquared/icebreaker-fpga) - Lattice iCE40UP5k 
@@ -136,6 +138,9 @@ Sub $100:
 
 Above $100, but honorable mentions
 - [ULX3S](https://radiona.org/ulx3s/) - multiple versions, Lattice ECP5 12F to 85F
+
+This link from Hackaday contains some other boards: 
+- [FPGA Board Hack](https://hackaday.io/project/159853-fpga-board-hack) - mostly Altera series, and some haven't been investigated carefully yet
 
 _**TODO** list other cheap FPGA development boards - bonus points if they are open source_
 
