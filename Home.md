@@ -122,6 +122,13 @@ We live in an exciting time where once prohibitively expensive hardware and soft
 
 EBAZ is a good example, but there are other very good candidates which you can look into:
 
+EBAZ series: 
+
+- There are different kinds of EBAZ miner control boards, including EBAZ4205(the common one), EBAZ4203, EBAZ4303, T9+, S9+, ...
+- 4205 is the most common one, and the cheapest
+- 4203 is quite interesting because it has two DDRs(often comes with only one though) and the xc7z010 chip can be replaced with a better xc7z020 without any problem, the IO connectors are also compatible with 4205
+- T9+ and S9+ also have two DDRs, but IO connectors are quite different
+
 Sub $15:
 - [Sipeed Tang Nano](https://xess.com/tang_nano_user/docs/_site/getting_started/) - GOWIN GW1N-1
 - [ColorLight 5A-75B](https://hackaday.com/2020/01/24/new-part-day-led-driver-is-fpga-dev-board-in-disguise/) - Lattice ECP5-25, [More infomation](https://github.com/q3k/chubby75), Scavenged LED control receiver card
