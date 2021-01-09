@@ -75,3 +75,29 @@ SWITCH S3 can be added if you short out missing R2649 Zero Ohm Resistor or link.
 
 X5 **50MHz 3225** oscillator can be added, you need to add 0 ohm resistor or link at R1372 and L29 on bottom of PCB.
 
+---
+
+## TODOs:
+
+From various discussions on the telegram chat, pasting it here so that it doesn't get lost:
+
+- **Implementing reset via board supervisor chip**
+
+  From time to time I have wished there was a reset button on the board, a member here mentioned that there is a power supervisor chip, i lolled it up and it has an unused ready made reset button input. All that is needed is a button n/o switching to ground. I haven't tried it yet but it looks as if there is just enough room to solder one on the board.
+  ![](https://imgur.com/8ABg0pN.png)
+  ![](https://imgur.com/4f42vMu.png)
+  ![](https://i.imgur.com/ykUEVKu.jpg)
+
+- **Add info about RTC**
+  
+  Also I have an idea what the X3 chip + Y2 crystal might be used for - based on the Y2 footprint which allows cylindrical crystals, it could be a RTC
+
+  X3 connects to A15 & D13, these are I2C, the chip pinout matches DS1307 RTC.
+
+  The fact that the rtc looks to be powered from Vcc will limit its usefulness, it should have a battery.
+
+- **Add info about Eth PHY and its clocking**
+
+  I looked up the ethernet phy: https://cdn.sos.sk/productdata/14/88/0bf34b90/ip101ga.pdf
+  the datasheet says, that the 25Mhz quarz is not needed
+  the clock can be derived from the TXCLK/RXCLK
