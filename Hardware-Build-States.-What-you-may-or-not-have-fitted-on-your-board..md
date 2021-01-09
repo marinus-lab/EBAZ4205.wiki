@@ -73,3 +73,6 @@ not really an issue as U72 IC and other components are missing and these are jus
 
 SWITCH S3 can be added if you short out missing R2649 Zero Ohm Resistor.
 Or you can just link right leg of SW2 to right leg of SW3 if looking from front of PCB. (leg closest to LAN socket)
+
+X5 50MHz 3225 oscillator can be added, you need to add 0 ohm resistor or link at R1372 and L29 on bottom of PCB.
+
