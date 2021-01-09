@@ -70,7 +70,9 @@ None of these boards had all components populated (schematics list these compone
 
 ## Schematic & PCB files
 
-- https://github.com/Elrori/EBAZ4205
+https://github.com/xjtuecho/EBAZ4205/tree/master/HW/ebaz4205
+
+Currently only the PCB design file has been found, the schematic is only available as a pdf export, but there are efforts underway to recreate the schematic in KiCad.
 
 ## Expansion boards
 
