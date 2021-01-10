@@ -108,6 +108,10 @@ _**TODO** create and link a page with detailed programming instructions (both Vi
 
 ## Development tools
 
+The Zynq Book is all about the Xilinx Zynq®-7000 All Programmable System on Chip (SoC) from Xilinx.
+
+http://www.zynqbook.com/
+
 ProgrammerSought articles about modifying and programming EBAZ4205
 
 https://programmersought.com/article/80046040945/
