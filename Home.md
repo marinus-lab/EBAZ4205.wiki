@@ -142,14 +142,12 @@ Sub $15:
 
 Sub $50:
 - [Fomu](https://www.crowdsupply.com/sutajio-kosagi/fomu) - Lattice ICE40UP5K - literally fits inside a USB port
-- [TinyFPGA-BX](https://tinyfpga.com/) - Lattice ICE40LP8K - Arduino Nano-sized board, plenty of pins reasonable logic resources.
 - [Nameless Monitor G-SYNC Module](https://twitter.com/Claude1079/status/1122467197933240322) - Altera Arria V GX, [More information](https://hackaday.io/project/159853-fpga-board-hack), Scavenged monitor G-SYNC module
 
 Sub $100:
 - [ICEBreaker](https://www.crowdsupply.com/1bitsquared/icebreaker-fpga) - Lattice iCE40UP5k 
 - [MiniZed](http://zedboard.org/product/minized) - Xilinx Zynq 7Z007S (single-core)
 - [Sinckerdoodle](https://krtkl.com/snickerdoodle/) - Zynq-7010
-
 
 Above $100, but honorable mentions
 - [ULX3S](https://radiona.org/ulx3s/) - multiple versions, Lattice ECP5 12F to 85F
