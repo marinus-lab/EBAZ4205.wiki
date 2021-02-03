@@ -99,5 +99,13 @@ From various discussions on the telegram chat, pasting it here so that it doesn'
 - **Add info about Eth PHY and its clocking**
 
   I looked up the ethernet phy: https://cdn.sos.sk/productdata/14/88/0bf34b90/ip101ga.pdf
-  the datasheet says, that the 25Mhz quarz is not needed
+  the datasheet says, that the 25Mhz quartz is not needed
   the clock can be derived from the TXCLK/RXCLK
+
+- **Info for people wanting to use the XADC facility.**
+
+I believe that there will be problems if anyone wanted to use the XADC inputs on the Zynq.
+The details for this are in Xilinx User Guide UG480.
+The problem is that there is no power connection to the VCCADC pin (J9) on the Zynq. This looks to be a design error or oversight. To allow this to work a **clean** connection to a 1.8V supply should be connected to C327 on the pin nearest C2350.
+In addition, there will be no power to the VREFP pin (L9). This is not required as an internal reference can be used. Alternatively, a 2V5 **ref** voltage could be supplied to C664 on the pin furthest from the data connectors.
+
