@@ -107,8 +107,10 @@ From various discussions on the telegram chat, pasting it here so that it doesn'
   I believe that there will be problems if anyone wanted to use the XADC inputs on the Zynq.
   The details for this are in Xilinx User Guide UG480.
   The problem is that there is no power connection to the VCCADC pin (J9) on the Zynq. This looks to be a design error or oversight. To 
-  allow this to work a **clean** connection to a 1.8V supply should be connected to C327 on the pin nearest C2350.
-[Imgur](https://i.imgur.com/WyjJ4Mp.png)
+  allow this to work a **clean** connection to a 1.8V supply should be connected to C327 on the pin nearest C2350.<br/>
+<a href="https://imgur.com/WyjJ4Mp"><img src="https://i.imgur.com/WyjJ4Mp.png" title="source: imgur.com" /></a><br/>
   In addition, there will be no power to the VREFP pin (L9). This is not required as an internal reference can be used. Alternatively, a 2V5 
-  **ref** voltage could be supplied to C664 on the pin furthest from the data connectors.
+  **ref** voltage could be supplied to C664 on the pin furthest from the data connectors.<br/>
+<a href="https://imgur.com/yophvJe"><img src="https://i.imgur.com/yophvJe.png" title="source: imgur.com" /></a><br/>
+
 
