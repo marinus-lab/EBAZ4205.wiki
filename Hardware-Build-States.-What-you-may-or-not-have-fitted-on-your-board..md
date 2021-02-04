@@ -109,7 +109,7 @@ From various discussions on the telegram chat, pasting it here so that it doesn'
   The problem is that there is no power connection to the VCCADC pin (J9) on the Zynq. This looks to be a design error or oversight. To 
   allow this to work a **clean** connection to a 1.8V supply should be connected to C327 on the pin nearest C2350.<br/>
 <a href="https://imgur.com/WyjJ4Mp"><img src="https://i.imgur.com/WyjJ4Mp.png?1" title="source: imgur.com" /></a><br/>
-  In addition, there will be no power to the VREFP pin (L9). This is not required as an internal reference can be used. Alternatively, a 2V5 
+  In addition, there will be no power to the VREFP pin (L9). This is not required as an internal reference can be used. Alternatively, a 1V25 
   **ref** voltage could be supplied to C664 on the pin furthest from the data connectors.<br/>
 <a href="https://imgur.com/yophvJe"><img src="https://i.imgur.com/yophvJe.png" title="source: imgur.com" /></a><br/>
 
