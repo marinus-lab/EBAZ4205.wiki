@@ -96,6 +96,8 @@ From various discussions on the telegram chat, pasting it here so that it doesn'
 
   The fact that the rtc looks to be powered from Vcc will limit its usefulness, it should have a battery.
 
+Update: DS1307 uses 5V, the RTC is connected to 3V3. The [PCF8523 RTC](https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf) can use 3V3 or 5V supply.
+
 - **Add info about Eth PHY and its clocking**
 
   I looked up the ethernet phy: https://cdn.sos.sk/productdata/14/88/0bf34b90/ip101ga.pdf
