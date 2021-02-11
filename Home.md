@@ -120,7 +120,7 @@ https://programmersought.com/article/39142405511/
 
 ## Examples
 
-_**TODO** list demo projects that people have tested and reported working_
+- [Bare Metal Network Example](https://github.com/xjtuecho/EBAZ4205/wiki/Bare-Metal-Network-Example)
 
 # Beyond EBAZ
 
