@@ -1,5 +1,7 @@
 # *** WIP ***
 
+Original Article: https://www.programmersought.com/article/78153940676/
+
 - Open Vivado
 - Select new Project
     - RTL Project
@@ -26,7 +28,7 @@
 |ENET0| |100 Mbps|
 |SDIO|IO PLL|100|
 |PL Fabric Clocks|||
-|[X] FCLK_CLK0|IO PLL|100|
+|[x] FCLK_CLK0|IO PLL|100|
 
   - Select `DDR Configuration`
 
@@ -39,7 +41,21 @@
 |ECC|Disabled|
 |Burst Length|8|
 |DDR|533.333333|
-|Internal VRef|[ ]|
+|Internal VRef|[]|
 |Juntion Temperature|Normal|
 
   - Select `MIO Configuration`
+    - [X] ENET0 - EMIO
+    - [X] SD0 - MIO 40 .. 45
+    - [X] UART1 - MIO 24 .. 25
+
+------
+
+Go back to the Block Design window and start connecting. What needs to be noted here is that ZYNQ defaults to the Gigabit Ethernet port GMII, and the board has a 100M interface, so you need to use the Concat module to convert it in the middle
+
+TODO: Generate new Image will use one from original article for now also explain how to do this (what to click etc)
+
+![Block Diagram ZYNQ7](https://images3.programmersought.com/694/ca/ca5713346e226b48ebf963cb5f2c692e.png)
+
+----
+
