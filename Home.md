@@ -112,6 +112,10 @@ The Zynq Book is all about the Xilinx Zynq®-7000 All Programmable System on Chi
 
 http://www.zynqbook.com/
 
+Nandland - FPGA for begginers.
+
+https://www.nandland.com/articles/fpga-101-fpgas-for-beginners.html
+
 
 ProgrammerSought articles about modifying and programming EBAZ4205
 
