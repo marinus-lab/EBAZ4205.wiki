@@ -90,6 +90,9 @@ _**TODO** link them here_
 
 and the community is encouraged to develop its own boards
 
+Basic daughter board schematics and Gerber files providing VGA, PS2 Keyboard and 2.54mm IO header available at link below
+https://github.com/dave18/EBAZ4205-Daughter-Board
+
 _**TODO** provide a template for a hardware module, similar to Digilents PMOD._
 
 ## Programming/Debug adapters
