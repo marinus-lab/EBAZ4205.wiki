@@ -153,6 +153,7 @@ Sub $50:
 - [Fomu](https://www.crowdsupply.com/sutajio-kosagi/fomu) - Lattice ICE40UP5K - literally fits inside a USB port
 - [TinyFPGA-BX](https://tinyfpga.com/) - Lattice ICE40LP8K - Arduino Nano-sized board, plenty of pins reasonable logic resources.
 - [Nameless Monitor G-SYNC Module](https://twitter.com/Claude1079/status/1122467197933240322) - Altera Arria V GX, [More information](https://hackaday.io/project/159853-fpga-board-hack), Scavenged monitor G-SYNC module
+- [Pano Logic Thin Clients](https://github.com/tomverbeure/panologic-g2/wiki), Xilinx Spartan 3E XC3S1600E and Spartan 6 Lx100/LX150 based thin clients.
 
 Sub $100:
 - [ICEBreaker](https://www.crowdsupply.com/1bitsquared/icebreaker-fpga) - Lattice iCE40UP5k 
