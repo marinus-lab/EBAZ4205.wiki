@@ -130,6 +130,7 @@ https://programmersought.com/article/39142405511/
 ## Examples
 
 - [Bare Metal Network Example](https://github.com/xjtuecho/EBAZ4205/wiki/Bare-Metal-Network-Example)
+- [KeitetsuWorks/EBAZ4205](https://github.com/KeitetsuWorks/EBAZ4205) - Vivado and PetaLinux project examples, GPIO Demo Application
 
 # Beyond EBAZ
 
