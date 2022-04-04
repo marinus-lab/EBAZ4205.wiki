@@ -80,7 +80,7 @@ There are a couple boards available from various vendors
 
 - [VGA & UART](https://www.aliexpress.com/item/1005001728565885.html)
 - [VGA & Camera](https://www.aliexpress.com/item/1005001530012988.html)
-
+- Minimal breakout board providing labeled I/O and power -[buy on Tindie](https://www.tindie.com/products/approachware/ebaz4205-minimal-breakout/) or view [open source hardware design](https://git.sr.ht/~ajk/ebaz4205_minimal_breakout)
 
 but as this board was initially a miner controller and not a development board, options are limited.
 
