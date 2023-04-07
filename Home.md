@@ -16,7 +16,7 @@ Since contribution is open (and encouraged!) for everyone, let's follow a few ru
  - **if you have used any existing resources, be sure to acknowledge and link to the work.** \
    Everybody likes the warm fuzzy feeling of contribution, so let's make sure more people get it :)
 
-If you have any questions, just ask in the Telegram group or post in the [documentation section of discussions](https://github.com/xjtuecho/EBAZ4205/discussions/categories/documentation), and we'll figure something out.
+If you have any questions, just ask in the Telegram group or post in the [documentation section of discussions](https://github.com/xjtuecho/EBAZ4205/discussions/categories/documentation), and we'll figure something out. The materials(tutorials, videos, buildroot images, PYNQ images) collected by various persons from the Telegram group is available for download at http://149.28.136.195:4205/ . 
 
 ## Table of Contents
 
